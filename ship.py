@@ -1,5 +1,4 @@
 # ship.py
-from enum import Enum
 from status import Ship_Status, Ship_Type, Ship_Orientation, Ship_Owner
 
 class Ship:
@@ -44,16 +43,20 @@ class Ship:
     def cell_list(self, value):
         self._cell_list = value
 
+    @property
+    def first_cell(self):
+        """The first_cell property."""
+        return self.first_cell
+    @first_cell.setter
+    def first_cell(self, value):
+        self.first_cell = value
 
-    def __init__(self, ship_type: Ship_Type, orientation: Ship_Orientation, owner: Ship_Owner = Ship_Owner.PLAYER1):
+
+    def __init__(self, ship_type: Ship_Type, owner: Ship_Owner = Ship_Owner.PLAYER1):
         self.ship_type = ship_type
-        self.orientation = orientation
         self.status = Ship_Status.UNUSED
         self.owner = owner
         self.cell_list = [self.status] * ship_type.value
-
-ship = Ship(Ship_Type.ACORAZADO,Ship_Orientation.HORIZONTAL)
-print(ship.cell_list)
 
         
 

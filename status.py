@@ -15,6 +15,10 @@ class Cell_Status(Enum):
     EMPTY = 1
     MISS = 2
     HIT = 3
+    ACORAZADO = 4
+    SUBMARINO = 5
+    DESTRUCTOR = 6
+
 
 class Ship_Type(Enum):
     ACORAZADO = 4

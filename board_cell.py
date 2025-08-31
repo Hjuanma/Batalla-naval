@@ -36,6 +36,12 @@ class Board_Cell:
                 return "O"
             case Cell_Status.HIT:
                 return "X"
+            case Cell_Status.ACORAZADO:
+                return "A"
+            case Cell_Status.SUBMARINO:
+                return "S"
+            case Cell_Status.DESTRUCTOR:
+                return "D"
             case _:
                 return "~"
             
