@@ -15,13 +15,16 @@ class Cell_Status(Enum):
     EMPTY = 1
     MISS = 2
     HIT = 3
-    SUNKEN = 4
 
 class Ship_Type(Enum):
     ACORAZADO = 4
     SUBMARINO = 3
     DESTRUCTOR = 2
 
-class Orientation(Enum):
+class Ship_Orientation(Enum):
     HORIZONTAL = 1
     VERTICAL = 2
+
+class Ship_Owner(Enum):
+    PLAYER1 = 1
+    PLAYER2 = 2
