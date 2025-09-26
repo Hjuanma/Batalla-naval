@@ -1,5 +1,5 @@
 # ship.py
-from status import Ship_Status, Ship_Type, Ship_Orientation
+from status import ShipStatus, ShipType, ShipOrientation
 
 class Ship:
     """
@@ -43,10 +43,10 @@ class Ship:
         """Propiedad para establecer la lista de celdas ocupadas por el barco."""
         self._cell_list = value
 
-    def __init__(self, ship_type: Ship_Type, ):
+    def __init__(self, ship_type: ShipType, ):
         """
         Inicializa el barco con su tipo, estado inicial, dueño y lista de celdas.
         """
         self.ship_type = ship_type
-        self.status = Ship_Status.UNUSED
+        self.status = ShipStatus.UNUSED
         self.cell_list = [self.status] * ship_type.value

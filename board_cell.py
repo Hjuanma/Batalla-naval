@@ -1,4 +1,4 @@
-from status import Cell_Status
+from status import CellStatus
 
 class Board_Cell:
     """
@@ -33,7 +33,7 @@ class Board_Cell:
         """Propiedad para establecer el estado de la celda."""
         self._status = value
 
-    def __init__(self, position_x: int, position_y: int, status: Cell_Status = Cell_Status.EMPTY):
+    def __init__(self, position_x: int, position_y: int, status: CellStatus = CellStatus.EMPTY):
         """
         Inicializa la celda con su posición y estado.
         """
@@ -46,15 +46,15 @@ class Board_Cell:
         Devuelve una representación en texto del estado de la celda.
         """
         match self._status:
-            case Cell_Status.MISS:
+            case CellStatus.MISS:
                 return "O"
-            case Cell_Status.HIT:
+            case CellStatus.HIT:
                 return "X"
-            case Cell_Status.ACORAZADO:
+            case CellStatus.ACORAZADO:
                 return "A"
-            case Cell_Status.SUBMARINO:
+            case CellStatus.SUBMARINO:
                 return "S"
-            case Cell_Status.DESTRUCTOR:
+            case CellStatus.DESTRUCTOR:
                 return "D"
             case _:
                 return "~"
