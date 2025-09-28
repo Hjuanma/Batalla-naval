@@ -1,5 +1,10 @@
 # Proyecto: Juego de Batalla Naval en Terminal
 
+Juego clásico de Batalla Naval para dos jugadores, jugado en la terminal.  
+Permite colocar barcos, atacar al oponente y visualizar el tablero en texto.
+
+---
+
 ## Historia de Usuario Principal
 
 **Título:** Juego de Batalla Naval en terminal  
@@ -63,8 +68,6 @@ Then los barcos deben aparecer representados con un carácter en el tablero most
 And ningún barco puede salirse de los límites o superponerse
 ```
 
----
-
 **Scenario: Turnos de ataque**  
 ```
 Given ambos jugadores tienen sus barcos colocados en el tablero
@@ -72,8 +75,6 @@ When un jugador ingresa por teclado la coordenada de ataque
 Then el sistema imprime en terminal si el disparo fue agua, impacto o hundimiento
 And el tablero en terminal se actualiza con "X" en caso de impacto y "O" en caso de agua
 ```
-
----
 
 **Scenario: Hundimiento de la flota**  
 ```
@@ -155,7 +156,69 @@ And el juego finaliza inmediatamente
 
 ---
 
+## Instalación
+
+1. Clona el repositorio:
+   ```
+   git clone https://github.com/Hjuanma/Batalla-naval
+   ```
+2. Accede a la carpeta del proyecto:
+   ```
+   cd Batalla naval
+   ```
+3. (Opcional) Crea un entorno virtual y actívalo.
+
+---
+
+## Ejecución
+
+Para iniciar el juego, ejecuta:
+```
+python main.py
+```
+
+---
+
+## Estructura del proyecto
+
+- `main.py`: Punto de entrada del juego y gestión de la interacción con el usuario.
+- `player.py`: Clase y lógica de los jugadores.
+- `board.py`: Clase y lógica del tablero.
+- `ship.py`: Clase y lógica de los barcos.
+- `game.py`: Lógica principal del juego.
+- `status.py`: Enumeraciones de estados y tipos.
+- `board_cell.py`: Clase para las celdas del tablero.
+- `test_battleship.py`: Pruebas unitarias automáticas.
+
+---
+
+## Pruebas
+
+Para ejecutar las pruebas unitarias y verificar el correcto funcionamiento del juego:
+```
+python test_battleship.py
+```
+o
+```
+python -m unittest discover
+```
+
+---
+
 ## Notas Técnicas
-- El juego será jugado únicamente en terminal.  
-- No requiere interfaz gráfica.  
-- Toda la interacción se realizará mediante entradas y salidas de texto.  
+
+- El juego se juega únicamente en terminal.
+- No requiere interfaz gráfica.
+- Toda la interacción se realiza mediante entradas y salidas de texto.
+
+---
+
+## Créditos
+
+Desarrollado por Hjuanma.
+
+---
+
+## Licencia
+
+MIT
